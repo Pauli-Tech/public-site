@@ -27,7 +27,7 @@ Instructions and repository guidelines for AI coding agents working on `paulitec
 
 PauliTech Public Site is a high-performance marketing and service website for PauliTech (Data Consolidation & IT Services based in Saskatoon, SK).
 
-- **Framework:** [Astro](https://astro.build/) (v6) with static site generation (`output: "static"`).
+- **Framework:** [Astro](https://astro.build/) (v7) with static site generation (`output: "static"`).
 - **Styling:** [Tailwind CSS](https://tailwindcss.com/) (v4) integrated via `@tailwindcss/vite` in [astro.config.mjs](file:///home/dpauli/paulitech-publicsite/astro.config.mjs).
 - **Type Checking:** TypeScript with strict configuration ([tsconfig.json](file:///home/dpauli/paulitech-publicsite/tsconfig.json) extending `astro/tsconfigs/strict`).
 - **Environment:** Managed via [devenv](https://devenv.sh/) and [direnv](https://direnv.net/).
